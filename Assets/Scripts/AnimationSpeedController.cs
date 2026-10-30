@@ -25,5 +25,20 @@ void Start()
         animator.speed = 2f;
     }
 
+    public void PlayBounce()
+    {
+        animator.Play("CubeBounce", 0, 0f);
+    }
+
+    public void PlayRotation()
+    {
+        animator.Play("CubeRotation", 0, 0f);
+    }
+
+    public void PlayScale()
+    {
+        animator.Play("CubeScale", 0, 0f);
+    }
+
 
 }
