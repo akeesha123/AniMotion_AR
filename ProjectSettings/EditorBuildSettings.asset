@@ -9,11 +9,11 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/ARPlayground.unity
-    guid: 2fdce4e10b076414dad9761953ea3950
-  - enabled: 1
     path: Assets/Scenes/Home.unity
     guid: 6706f6fb5d528254db9dae07b5dcb76e
+  - enabled: 1
+    path: Assets/Scenes/ARPlayground.unity
+    guid: 2fdce4e10b076414dad9761953ea3950
   - enabled: 1
     path: Assets/Scenes/Keyframes.unity
     guid: 6f9b48e26608ac54cb3815383d9ed28c
