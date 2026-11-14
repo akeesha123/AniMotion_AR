@@ -15,6 +15,12 @@ public class SceneNavigationManager : MonoBehaviour
         SceneManager.LoadScene("Keyframes");
     }
 
+    // Open Module 3
+    public void OpenModule3()
+    {
+        SceneManager.LoadScene("HumanAnimation");
+    }
+
     // Return to Home
     public void OpenHome()
     {
