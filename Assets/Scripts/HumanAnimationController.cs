@@ -1,71 +1,39 @@
 using UnityEngine;
-using TMPro;
 
 public class HumanAnimationController : MonoBehaviour
 {
-    public Animator characterAnimator;
-    public TMP_Text animationInfoText;
+    private Animator animator;
 
-    private void PlayAnimation(string animationName, string description)
+    void Start()
     {
-        if (characterAnimator == null)
-        {
-            animationInfoText.text = "Please assign the Human Character Animator.";
-            return;
-        }
-
-        characterAnimator.Play(animationName, 0, 0f);
-        animationInfoText.text = description;
+        animator = GetComponent<Animator>();
     }
 
-    public void PlayWalk()
+    public void Walk()
     {
-        PlayAnimation("Walk",
-            "WALK ANIMATION\n\nThe character moves its legs and arms to walk.");
+        animator.SetBool("IsWalking", true);
+        animator.SetBool("IsRunning", false);
     }
 
-    public void PlayRun()
+    public void Run()
     {
-        PlayAnimation("Run",
-            "RUN ANIMATION\n\nThe character moves faster while running.");
+        animator.SetBool("IsWalking", false);
+        animator.SetBool("IsRunning", true);
     }
 
-    public void PlayJump()
+    public void Stop()
     {
-        PlayAnimation("Jump",
-            "JUMP ANIMATION\n\nThe character bends its legs and jumps upward.");
+        animator.SetBool("IsWalking", false);
+        animator.SetBool("IsRunning", false);
     }
 
-    public void PlayWave()
+    public void Jump()
     {
-        PlayAnimation("Wave",
-            "WAVE ANIMATION\n\nThe character raises an arm and waves.");
+        animator.SetTrigger("Jump");
     }
 
-    public void SetSlowSpeed()
+    public void Wave()
     {
-        SetSpeed(0.5f, "SLOW SPEED (0.5x)");
-    }
-
-    public void SetNormalSpeed()
-    {
-        SetSpeed(1f, "NORMAL SPEED (1x)");
-    }
-
-    public void SetFastSpeed()
-    {
-        SetSpeed(2f, "FAST SPEED (2x)");
-    }
-
-    private void SetSpeed(float speed, string message)
-    {
-        if (characterAnimator == null)
-        {
-            animationInfoText.text = "Please assign the Human Character Animator.";
-            return;
-        }
-
-        characterAnimator.speed = speed;
-        animationInfoText.text = message;
+        animator.SetTrigger("Wave");
     }
 }
