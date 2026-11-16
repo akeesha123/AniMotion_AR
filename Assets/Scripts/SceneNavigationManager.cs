@@ -18,7 +18,7 @@ public class SceneNavigationManager : MonoBehaviour
     // Open Module 3
     public void OpenModule3()
     {
-        SceneManager.LoadScene("HumanAnimation");
+        SceneManager.LoadScene("HumanAnimotion");
     }
 
     // Return to Home
