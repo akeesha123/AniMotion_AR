@@ -26,6 +26,13 @@ public class SceneNavigationManager : MonoBehaviour
     {
         SceneManager.LoadScene("CharacterExpressionStudio");
     }
+    // Open Module 5
+    public void OpenModule5()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene(
+            "AdvancedAnimationStudio"
+        );
+    }
 
     // Return to Home
     public void OpenHome()

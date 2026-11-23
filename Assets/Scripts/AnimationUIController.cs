@@ -164,7 +164,7 @@ public class AnimationUIController : MonoBehaviour
             panel.transform,
             new Vector2(0.78f, 0.2f),
             new Vector2(0.96f, 0.8f),
-            new Color(0.12f, 0.28f, 0.48f)
+            new Color(0.0f, 0.65f, 0.65f)
         );
 
         homeButton.onClick.AddListener(OpenHome);
