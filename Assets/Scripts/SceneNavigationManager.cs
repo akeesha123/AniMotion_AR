@@ -21,6 +21,12 @@ public class SceneNavigationManager : MonoBehaviour
         SceneManager.LoadScene("HumanAnimotion");
     }
 
+    // Open Module 4
+    public void OpenModule4()
+    {
+        SceneManager.LoadScene("CharacterExpressionStudio");
+    }
+
     // Return to Home
     public void OpenHome()
     {
