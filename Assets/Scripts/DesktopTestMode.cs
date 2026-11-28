@@ -5,9 +5,13 @@ public class DesktopTestMode : MonoBehaviour
     [Header("Testing Settings")]
     public GameObject animationStudioPrefab;
 
+    [Header("Object Position")]
+    public float distanceFromCamera = 4.5f;
+    public float verticalOffset = 0f;
+
     private GameObject testStudio;
 
-    void Start()
+    private void Start()
     {
         if (animationStudioPrefab == null)
         {
@@ -15,21 +19,29 @@ public class DesktopTestMode : MonoBehaviour
             return;
         }
 
-        // Create the animation studio in front of the camera
-        Vector3 spawnPosition = new Vector3(0, 0, 4);
+        Camera mainCamera = Camera.main;
+
+        if (mainCamera == null)
+        {
+            Debug.LogError("Main Camera not found!");
+            return;
+        }
+
+        // Desktop background
+        mainCamera.clearFlags = CameraClearFlags.SolidColor;
+        mainCamera.backgroundColor = new Color(0.025f, 0.055f, 0.12f);
+
+        // Spawn object in front of camera
+        Vector3 spawnPosition =
+            mainCamera.transform.position +
+            mainCamera.transform.forward * distanceFromCamera +
+            mainCamera.transform.up * verticalOffset;
 
         testStudio = Instantiate(
             animationStudioPrefab,
             spawnPosition,
             Quaternion.identity
         );
-
-        testStudio.transform.position =
-    Camera.main.transform.position +
-    Camera.main.transform.forward * 5f;
-
-        testStudio.transform.rotation =
-            Quaternion.identity;
 
         Debug.Log("Desktop Testing Mode Started!");
     }
