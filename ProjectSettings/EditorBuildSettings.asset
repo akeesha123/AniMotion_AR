@@ -12,14 +12,20 @@ EditorBuildSettings:
     path: Assets/Scenes/Home.unity
     guid: 6706f6fb5d528254db9dae07b5dcb76e
   - enabled: 1
+    path: Assets/Scenes/firstAnimation.unity
+    guid: 542bfc8bef068794191a5ab182e72e46
+  - enabled: 0
     path: Assets/Scenes/ARPlayground.unity
     guid: 2fdce4e10b076414dad9761953ea3950
   - enabled: 1
     path: Assets/Scenes/Keyframes.unity
     guid: 6f9b48e26608ac54cb3815383d9ed28c
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/HumanAnimotion.unity
     guid: c1934a5f09cf2f340b90d3e8ce319760
+  - enabled: 1
+    path: Assets/Scenes/secondAnimation.unity
+    guid: 3dd54da05a9833f48bea5040ab65c595
   - enabled: 1
     path: Assets/Scenes/CharacterExpressionStudio.unity
     guid: f61a5acd26f35624888d881042bb96c0

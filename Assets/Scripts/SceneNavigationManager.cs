@@ -6,7 +6,7 @@ public class SceneNavigationManager : MonoBehaviour
     // Open Module 1
     public void OpenModule1()
     {
-        SceneManager.LoadScene("ARPlayground");
+        SceneManager.LoadScene("firstAnimation");
     }
 
     // Open Module 2
@@ -18,7 +18,7 @@ public class SceneNavigationManager : MonoBehaviour
     // Open Module 3
     public void OpenModule3()
     {
-        SceneManager.LoadScene("HumanAnimotion");
+        SceneManager.LoadScene("secondAnimation");
     }
 
     // Open Module 4
